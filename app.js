@@ -9,7 +9,7 @@
   const sb = sbReady ? window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY) : null;
 
   const state = {
-    teams: [], players: [], matches: [], rondes: [],
+    teams: [], players: [], matches: [], maps: new Map(),
     user: null, me: null,
     sheetError: null, dbError: null,
     rules: null, rulesError: null,
@@ -165,7 +165,7 @@
     try {
       const [m, r] = await Promise.all([fetchTab(C.SHEET_MATCHS), fetchTab(C.SHEET_RONDES)]);
       state.matches = L.buildMatches(m);
-      state.rondes = L.buildRondes(r);
+      state.maps = L.buildRondes(r);
       state.sheetError = null;
     } catch (e) {
       state.sheetError =
@@ -232,11 +232,37 @@
     if (state.sheetError) return notice('Google Sheet inaccessible', state.sheetError);
     const cur = L.currentRound(state.matches);
     if (cur == null) return notice('Pas encore de ronde', 'Les confrontations apparaîtront ici dès qu’elles seront renseignées dans le Google Sheet.');
-    const map = (state.rondes.find((r) => r.round === cur) || {}).map;
+    const map = state.maps.get(cur);
     const list = state.matches.filter((m) => m.round === cur);
     return h('section', {},
       h('h1', { class: 'round-title' }, `${L.roundLabel(cur, C.FINAL_ROUND)} - `, h('span', { class: map ? 'map' : 'map muted' }, map || 'map à annoncer')),
       h('div', { class: 'matches' }, list.map(matchCard)));
+  }
+
+  /* =============================== Vue : historique =============================== */
+  function matchRow(m) {
+    const cell = (tag, cls) => {
+      const t = teamByTag(tag);
+      const win = m.winner && key(m.winner) === key(tag);
+      return h('div', { class: 'hrow-team ' + cls + (win ? ' win' : '') },
+        t ? banner(t, 'mini-banner') : null,
+        h('span', { class: 'hn' }, t ? t.name : tag), t ? teamTag(t) : null, win ? h('span', {}, '🏆') : null);
+    };
+    const score = m.hasScore
+      ? h('div', { class: 'hrow-score' }, h('div', { class: 'pts' }, `⭐ ${m.s1} - ${m.s2}`),
+        m.c1 != null && m.c2 != null ? h('div', { class: 'muted small' }, `🪙 ${m.c1} - ${m.c2}`) : null)
+      : h('div', { class: 'hrow-score muted small' }, 'décision');
+    return h('div', { class: 'hrow' }, cell(m.t1, 'l'), score, cell(m.t2, 'r'));
+  }
+
+  function viewHistorique() {
+    if (state.sheetError) return notice('Google Sheet inaccessible', state.sheetError);
+    const past = L.pastRounds(state.matches);
+    if (!past.length) return notice('Pas encore de ronde terminée', 'Les résultats des rondes passées apparaîtront ici.');
+    return h('section', {}, h('h1', {}, 'Historique des rondes'),
+      past.map(({ round, matches }) => h('div', { class: 'card hround' },
+        h('h2', {}, `${L.roundLabel(round, C.FINAL_ROUND)} - `, h('span', { class: 'map' }, state.maps.get(round) || 'map non renseignée')),
+        matches.map(matchRow))));
   }
 
   /* =============================== Vue : classement =============================== */
@@ -572,13 +598,14 @@
   /* =============================== Shell / routage =============================== */
   const ROUTES = {
     ronde: { label: 'Ronde en cours', view: viewRonde },
+    historique: { label: 'Historique', view: viewHistorique },
     classement: { label: 'Classement', view: viewClassement },
     equipes: { label: 'Équipes', view: viewEquipes },
     reglement: { label: 'Règlement', view: viewReglement },
     compte: { label: 'Mon compte', view: viewCompte, auth: true },
     admin: { label: 'Admin', view: viewAdmin, admin: true },
   };
-  const AUTO_REFRESH_ROUTES = new Set(['ronde', 'classement', 'equipes']);
+  const AUTO_REFRESH_ROUTES = new Set(['ronde', 'historique', 'classement', 'equipes']);
 
   const currentRoute = () => {
     const r = location.hash.replace('#', '');
@@ -588,7 +615,7 @@
   function setupScreen() {
     return h('div', { class: 'card notice' },
       h('h2', {}, 'Configuration à terminer'),
-      h('p', {}, 'Ouvre js/config.js et renseigne :'),
+      h('p', {}, 'Ouvre config.js et renseigne :'),
       h('ul', {},
         !C.SUPABASE_URL || !C.SUPABASE_ANON_KEY ? h('li', {}, 'SUPABASE_URL et SUPABASE_ANON_KEY') : null,
         !C.SHEET_ID ? h('li', {}, 'SHEET_ID (l’identifiant de ton Google Sheet)') : null,
