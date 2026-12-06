@@ -5,12 +5,12 @@ window.CONFIG = {
   TITLE: 'Double Trouble Party 2',
 
   // Supabase > Project Settings > API
-  SUPABASE_URL: '',        // ex. https://abcdxyz.supabase.co
-  SUPABASE_ANON_KEY: '',   // la clé "anon" / "publishable" (publique, pas la service_role !)
+  SUPABASE_URL: 'https://upryesibltjkhxatsqti.supabase.co',        // ex. https://abcdxyz.supabase.co
+  SUPABASE_ANON_KEY: 'sb_publishable_RPbZ9-vg1rp9nI3ERRri9w_5k-b9Ix_',   // la clé "anon" / "publishable" (publique, pas la service_role !)
 
   // Google Sheet : l'identifiant est la partie longue de son adresse
   // https://docs.google.com/spreadsheets/d/ <<< SHEET_ID >>> /edit
-  SHEET_ID: '',
+  SHEET_ID: '1YFWL6dVmehjFsF1EI9SY41wW_HKLcQYbHenbjYCUvU4',
   SHEET_MATCHS: 'Matchs',  // nom de l'onglet des résultats
   SHEET_RONDES: 'Rondes',  // nom de l'onglet ronde -> map
 
