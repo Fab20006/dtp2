@@ -84,10 +84,22 @@
       .map(resolveMatch);
   }
 
+  // Onglet Rondes : "Ronde" + "Map" -> Map(numéro -> nom)
   function buildRondes(objs) {
-    return objs
-      .map((o) => ({ round: num(o.ronde), map: (o.map || '').trim() }))
-      .filter((r) => r.round != null);
+    const maps = new Map();
+    for (const o of objs) {
+      const r = num(o.ronde), name = (o.map || '').trim();
+      if (r != null && name) maps.set(r, name);
+    }
+    return maps;
+  }
+
+  // Rondes entièrement jouées, de la plus récente à la plus ancienne.
+  function pastRounds(matches) {
+    const rounds = [...new Set(matches.map((m) => m.round))].sort((a, b) => b - a);
+    return rounds
+      .filter((r) => matches.filter((m) => m.round === r).every((m) => m.status === 'done'))
+      .map((r) => ({ round: r, matches: matches.filter((m) => m.round === r) }));
   }
 
   /* ---------- Classement ---------- */
@@ -146,5 +158,5 @@
     return out;
   }
 
-  return { parseCSV, toObjects, num, key, resolveMatch, buildMatches, buildRondes, standings, currentRound, roundLabel, warnings };
+  return { parseCSV, toObjects, num, key, resolveMatch, buildMatches, buildRondes, pastRounds, standings, currentRound, roundLabel, warnings };
 });
