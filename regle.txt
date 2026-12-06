@@ -1,0 +1,15 @@
+# Règlement
+
+Écris ton règlement ici : ce fichier s'affiche tel quel dans l'onglet « Règlement ».
+
+## Mise en forme possible
+
+- Une ligne qui commence par # est un grand titre
+- Une ligne qui commence par ## est un sous-titre
+- Les lignes qui commencent par - forment une liste
+- Un mot entre **doubles étoiles** apparaît en gras
+- Une ligne vide sépare deux paragraphes
+
+## Exemple
+
+Chaque équipe affronte une fois toutes les autres, puis les **2 meilleures équipes** se retrouvent en finale.
