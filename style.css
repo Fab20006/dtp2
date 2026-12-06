@@ -39,14 +39,13 @@ h3 { font-size: 1.1rem; }
 .brand-star { font-size: 1.9rem; filter: drop-shadow(0 2px 0 #0006); }
 .brand strong { display: block; font-size: 1.15rem; line-height: 1.1; }
 .brand small { color: var(--muted); font-size: .75rem; }
-nav { display: flex; gap: 4px; flex: 1; overflow-x: auto; scrollbar-width: none; }
-nav::-webkit-scrollbar { display: none; }
+nav { display: flex; flex-wrap: wrap; gap: 4px; flex: 1; }
 nav a { text-decoration: none; padding: 8px 14px; border-radius: 999px; color: var(--muted); font-weight: 500; white-space: nowrap; }
 nav a:hover { color: var(--text); background: var(--card); }
 nav a.active { background: var(--star); color: #2a1f00; font-weight: 600; }
 #auth { display: flex; align-items: center; gap: 10px; }
 .who { display: flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 500; }
-@media (max-width: 720px) { nav { order: 3; flex-basis: 100%; } #auth { margin-left: auto; } }
+@media (max-width: 720px) { nav { order: 3; flex-basis: 100%; } nav a { padding: 6px 12px; font-size: .95rem; } #auth { margin-left: auto; } }
 
 .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 18px 60px; }
 .foot { text-align: center; color: var(--muted); font-size: .8rem; padding-bottom: 24px; }
