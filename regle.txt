@@ -1,15 +1,31 @@
-# Règlement
+# REGLES EDITION #1
 
-Écris ton règlement ici : ce fichier s'affiche tel quel dans l'onglet « Règlement ».
+Ce qu'on vous propose est un tournoi sur un **jeu** vidéo. Les participants sont donc là pour **jouer** et passer du bon temps
+:no_entry_sign::warning:**Aucune insulte ou manque de respect envers qui que ce soit sur ce serveur ne sera toléré**:warning::no_entry_sign:
+Sanction très fortement possible : ban du serveur + disqualification totale du tournoi
 
-## Mise en forme possible
 
-- Une ligne qui commence par # est un grand titre
-- Une ligne qui commence par ## est un sous-titre
-- Les lignes qui commencent par - forment une liste
-- Un mot entre **doubles étoiles** apparaît en gras
-- Une ligne vide sépare deux paragraphes
+Maintenant que ce rappel essentiel est fait, venons en au vif du sujet !
 
-## Exemple
+Ceci est un tournoi sur :star:**Super Mario Party Jamboree**:star: en **duo** :people_holding_hands:
 
-Chaque équipe affronte une fois toutes les autres, puis les **2 meilleures équipes** se retrouvent en finale.
+Chaque match opposera 2 duos. Une équipe sera désignée hôte, mais rien n'empêche sur accord entre les joueurs que l'autre équipe host la partie
+Les 4 joueurs jouent une partie selon les paramètres suivants :
+
+- 15 tours
+- Etoiles bonus : avec
+- Mini-jeu Dynamique : sans
+- Choix des mini-jeux : hasard
+
+
+A la fin de la partie, chaque joueur doit prendre une capture d'écran du tableau final (comme le montre l'exemple ci dessous)
+
+
+# Format :
+
+A chaque match, une map sera imposée
+Par exemple, le premier match de Poule de **chaque équipe** pourrait être imposé sur **Circuit Déjanté**
+Il faut avoir débloqué toutes les maps du jeu (ou au moins être certains d'avoir un joueur ayant toutes les maps)
+
+C'est un format toutes rondes. C'est à dire que chaque équipe affontera chaque équipe une fois. Cela nous fait donc 5 rondes.
+A l'issue des 5 rondes, les 2 meilleures équipes se disputeront la finale en BO1 par défaut, ou BO3 sur accord mutuel des 2 équipes (on pourra choisir d'ajouter des picks et bans mais on verra ça plus tard)
