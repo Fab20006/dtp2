@@ -79,6 +79,7 @@
         s1: num(o.stars1), c1: num(o.coins1),
         s2: num(o.stars2), c2: num(o.coins2),
         override: (o.vainqueur || '').trim(),
+        time: (o.horaire || o.date || o.heure || '').trim(),
       }))
       .filter((m) => m.round != null && m.t1 && m.t2)
       .map(resolveMatch);

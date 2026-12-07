@@ -224,6 +224,7 @@
         h('div', { class: 'pts' }, `⭐ ${m.s1} - ${m.s2}`),
         m.c1 != null && m.c2 != null ? h('div', { class: 'coins' }, `🪙 ${m.c1} - ${m.c2}`) : null);
     }
+    if (m.time && m.status !== 'done') mid.prepend(h('div', { class: 'when' }, '🕒 ' + m.time));
     return h('article', { class: 'match' }, side(m.t1), mid, side(m.t2));
   }
 
@@ -615,7 +616,7 @@
   function setupScreen() {
     return h('div', { class: 'card notice' },
       h('h2', {}, 'Configuration à terminer'),
-      h('p', {}, 'Ouvre config.js et renseigne :'),
+      h('p', {}, 'Ouvre js/config.js et renseigne :'),
       h('ul', {},
         !C.SUPABASE_URL || !C.SUPABASE_ANON_KEY ? h('li', {}, 'SUPABASE_URL et SUPABASE_ANON_KEY') : null,
         !C.SHEET_ID ? h('li', {}, 'SHEET_ID (l’identifiant de ton Google Sheet)') : null,
