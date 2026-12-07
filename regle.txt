@@ -1,15 +1,15 @@
-# REGLES EDITION #1
+# REGLES EDITION #2
 
 Ce qu'on vous propose est un tournoi sur un **jeu** vidéo. Les participants sont donc là pour **jouer** et passer du bon temps
-:no_entry_sign::warning:**Aucune insulte ou manque de respect envers qui que ce soit sur ce serveur ne sera toléré**:warning::no_entry_sign:
-Sanction très fortement possible : ban du serveur + disqualification totale du tournoi
+**Aucune insulte ou manque de respect envers qui que ce soit ne sera toléré**
+Sanction très fortement possible : disqualification totale du tournoi
 
 
 Maintenant que ce rappel essentiel est fait, venons en au vif du sujet !
 
-Ceci est un tournoi sur :star:**Super Mario Party Jamboree**:star: en **duo** :people_holding_hands:
+Ceci est un tournoi sur **Super Mario Party Jamboree** en **équipe**
 
-Chaque match opposera 2 duos. Une équipe sera désignée hôte, mais rien n'empêche sur accord entre les joueurs que l'autre équipe host la partie
+Chaque match opposera 2 duos d'équipes différentes
 Les 4 joueurs jouent une partie selon les paramètres suivants :
 
 - 15 tours
@@ -18,14 +18,16 @@ Les 4 joueurs jouent une partie selon les paramètres suivants :
 - Choix des mini-jeux : hasard
 
 
-A la fin de la partie, chaque joueur doit prendre une capture d'écran du tableau final (comme le montre l'exemple ci dessous)
+A la fin de la partie, un joueur doit prendre un screen du tableau final et le poster dans résultat-match (sur discord)
 
 
 # Format :
 
-A chaque match, une map sera imposée
-Par exemple, le premier match de Poule de **chaque équipe** pourrait être imposé sur **Circuit Déjanté**
+A chaque ronde, une map sera imposée
+Par exemple, le premier match de **chaque équipe** pourrait être imposé sur **Circuit Déjanté**
+
 Il faut avoir débloqué toutes les maps du jeu (ou au moins être certains d'avoir un joueur ayant toutes les maps)
 
 C'est un format toutes rondes. C'est à dire que chaque équipe affontera chaque équipe une fois. Cela nous fait donc 5 rondes.
-A l'issue des 5 rondes, les 2 meilleures équipes se disputeront la finale en BO1 par défaut, ou BO3 sur accord mutuel des 2 équipes (on pourra choisir d'ajouter des picks et bans mais on verra ça plus tard)
+
+A l'issue des 5 rondes, les 2 meilleures équipes se disputeront la finale en BO1 par défaut, ou BO3 sur accord mutuel des 2 équipes
