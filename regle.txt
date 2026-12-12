@@ -17,6 +17,8 @@ Les 4 joueurs jouent une partie selon les paramètres suivants :
 
 A la fin de la partie, un joueur doit prendre un screen du tableau final et le poster dans résultat-match (sur discord)
 
+## Comment gagner un match ?
+
 Pour déterminer l'équipe victorieuse de la partie, on cumule les étoiles et pièces des 2 joueurs de chaque équipe
 
 L'équipe qui a le plus d'étoiles gagne la partie
@@ -24,7 +26,7 @@ En cas d'égalité du nombre d'étoiles, l'équipe qui a le plus de pièces gagn
 En cas d'égalité du nombre d'étoiles et de pièces, le joueur qui a fini premier au classement individuel fait gagner son équipe
 En cas d'égalité du nombre d'étoiles et de pièces et au classement individuel, une room devra être réouverte entre les joueurs à égalité pour faire un lancer de dé (celui pour déterminer l'ordre des joueurs de la partie). Le joueur avec le plus gros score fait remporter son équipe
 
-Pour les problèmes de connexion:
+## Pour les problèmes de connexion:
 Si une déconnexion arrive avant la sélection du mini-jeu du premier tour, la partie doit être relancée
 Si une déconnexion survient après la sélection du mini-jeu du premier tour, on continue la partie. L'hôte peut mettre en pause pour attendre le retour du joueur
 S'il y a plusieurs déconnexions, le match peut être reporté sur accord mutuel des équipes
@@ -37,6 +39,8 @@ Par exemple, le premier match de **chaque équipe** est imposé sur **Bois rieur
 Il faut avoir débloqué toutes les maps du jeu (ou au moins être certains d'avoir un joueur ayant toutes les maps)
 
 C'est un format toutes rondes. C'est à dire que chaque équipe affrontera chaque équipe une fois. Cela nous fait donc 5 rondes.
+
+## Classement :
 
 A l'issue des 5 rondes, les 2 meilleures équipes se disputeront la finale en BO1 par défaut, ou BO3 sur accord mutuel des 2 équipes
 Le classement est fait selon les règles dans cet ordre:
