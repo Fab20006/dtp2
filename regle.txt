@@ -9,17 +9,25 @@ Maintenant que ce rappel essentiel est fait, venons en au vif du sujet !
 
 Ceci est un tournoi sur **Super Mario Party Jamboree** en **équipe**
 
+Ce tournoi se joue en équipe de 2 à 5 joueurs
 Chaque match opposera 2 duos d'équipes différentes
 Les 4 joueurs jouent une partie selon les paramètres suivants :
 
-- 15 tours
-- Etoiles bonus : avec
-- Mini-jeu Dynamique : sans
-- Choix des mini-jeux : hasard
-
+(paramètres à déterminer selon le vote sur discord)
 
 A la fin de la partie, un joueur doit prendre un screen du tableau final et le poster dans résultat-match (sur discord)
 
+Pour déterminer l'équipe vainqueure de la partie, on cumule les étoiles et pièces des 2 joueurs de chaque équipe
+
+L'équipe qui a le plus d'étoiles gagne la partie
+En cas d'égalité du nombre d'étoiles, l'équipe qui a le plus de pièces gagne la partie
+En cas d'égalité du nombre d'étoiles et de pièces, le joueur qui a finit premier au classement individuel fait gagner son équipe
+En cas d'égalité du nombre d'étoiles et de pièces et au classement individuel, une room devra être réouverte entre les 2 joueurs (ou 4 dans un cas extrêmement rare) à égalité pour faire un lancer de dé (celui pour déterminer l'ordre des joueurs de la partie). Le joueur avec le plus gros score fait remporter son équipe
+
+Pour les problèmes de connexion:
+Si une déconnexion arrive avant la sélection du mini-jeu du premier tour, la partie doit être relancée
+Si une déconnexion survient après la sélection du mini-jeu du premier tour, on continue la partie. L'hôte peut mettre en pause pour attendre le retour du joueur
+S'il y a plusieurs déconnexions, le match peut être reporté sur accord mutuel des équipes
 
 # Format :
 
