@@ -31,7 +31,7 @@ En cas d'égalité du nombre d'étoiles, l'équipe qui a le plus de pièces gagn
 En cas d'égalité du nombre d'étoiles et de pièces, le joueur qui a fini premier au classement individuel fait gagner son équipe
 En cas d'égalité du nombre d'étoiles et de pièces et au classement individuel, une room devra être réouverte entre les joueurs à égalité pour faire un lancer de dé (celui pour déterminer l'ordre des joueurs de la partie). Le joueur avec le plus gros score fait remporter son équipe
 
-## Paramètres du Match
+## Règles du Match
 Les 4 joueurs jouent une partie selon les paramètres suivants :
 
 (paramètres à déterminer selon le vote sur discord)
